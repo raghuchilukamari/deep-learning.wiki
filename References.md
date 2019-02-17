@@ -18,4 +18,10 @@ Prioritized Experience Replay - https://arxiv.org/abs/1511.05952
 
 Dueling Network Architectures for Deep Reinforcement Learning - https://arxiv.org/abs/1511.06581
 
+Human-level control through deep reinforcement learning - https://storage.googleapis.com/deepmind-media/dqn/DQNNaturePaper.pdf
+
+Write your own DQN using - 
+https://keon.io/deep-q-learning/
+https://pytorch.org/tutorials/intermediate/reinforcement_q_learning.html
+
 
